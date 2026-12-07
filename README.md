@@ -15,7 +15,6 @@ Estudante do Ensino Médio e de Desenvolvimento Web no Instituto Percorre, busco
 ## 🚀 Atualmente
 
 - 💻 Desenvolvendo meu portfólio com HTML, CSS e JavaScript
-- 🌐 Criando o site da Lupita, meu TCC no Instituto Percorre
 - 📚 Estudando HTML, CSS, JavaScript e Lógica de programação
 - 🎯 Em busca de oportunidades para crescer na área de TI
 
